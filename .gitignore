@@ -46,6 +46,8 @@ application-local.yaml
 uploads/
 tmp/
 temp/
+backend-config/
+public/videos/
 
 # =========================
 # Docs & SQL in subdirectories
